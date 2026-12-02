@@ -49,11 +49,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -86,23 +86,38 @@
      "insufficient_data": false,
      "t2_sample": [
       {
+       "link": "https://doi.org/10.48550/arxiv.2610.28539",
+       "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2605.23146",
+       "title": "Infra-Bayesian Reinforcement Learning Agents Outperform Classical RL For Worst-Case Robustness",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.5281/zenodo.21797407",
+       "title": "Digital Jonestown: AI's Faith, Cult, and Digital Religion Risks",
+       "year": 2025
+      },
+      {
        "link": "https://doi.org/10.2139/ssrn.5533018",
        "title": "My AI, My Regime: Authoritarian Personalism in User-AI Governance by Form",
        "year": 2025
       }
      ],
-     "t2_works": 1,
+     "t2_works": 4,
      "t3_capped": false,
      "t3_orgs": 2,
      "t3_university_groups": 1,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.00817,
-     "t1_ai_works": 943,
-     "t1_total_works": 115452,
+     "t1_ai_share": 0.00809,
+     "t1_ai_works": 1128,
+     "t1_total_works": 139385,
      "tier": "Nascent"
     }
    }
@@ -110,8 +125,6 @@
   "AU": {
    "attention": {
     "frontier": {
-     "a1_latest_month_pct": 0.006192592592592593,
-     "a1_trend_ratio": null,
      "alignment_article_exists_in_principal_language": true,
      "insufficient_data": true,
      "tier": null
@@ -158,24 +171,22 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
     "frontier": {
      "complete": false,
-     "focus": [
-      "talent"
-     ],
+     "focus": [],
      "missing": [
       "attention"
      ],
-     "profile": "single",
-     "stage_floor": "Emerging"
+     "profile": "consolidated",
+     "stage_floor": "Established"
     },
     "mainstream": {
      "complete": false,
@@ -194,68 +205,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.19542109",
-       "title": "Art as an Algorithmic Virus: Unifying the Generative Crash and AI Value Convergence via Cognitive Affordances",
-       "year": 2036
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.19407789",
-       "title": "Art as an Algorithmic Virus: Unifying the Generative Crash and AI Value Convergence via Cognitive Affordances",
-       "year": 2036
-      },
-      {
-       "link": "https://doi.org/10.64628/aa.xwy93ygnn",
-       "title": "Australia just outlined more ‘AI safety’ priorities, but is the plan actually coherent?",
+       "link": "https://doi.org/10.48550/arxiv.2611.07247",
+       "title": "Goal Revelation as a Bridge Between Information-Theoretic Empowerment and Capability-Based Human Power",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.64898/2026.07.10.737654",
-       "title": "Evaluating the cross-species transferability and scaling of sequence-to-function predictions in AlphaGenome",
+       "link": "https://doi.org/10.5281/zenodo.23814757",
+       "title": "AgentPROV corpora v0.1.0: the collection index",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3390/tropicalmed11070186",
-       "title": "Artificial Intelligence Tools in Pre-Travel Health Consultations: A Scoping Review of Clinical Evidence, Implementation Gaps, and Emerging Opportunities",
+       "link": "https://doi.org/10.48550/arxiv.2610.34358",
+       "title": "EAST: Embodied AI Safety Testing via Systematic Fault Injection in Digital Twins",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1002/eng2.70941",
-       "title": "Harnessing Generative AI Within Human‐Aligned Constraints: Exploring Control Strategies and Existential Considerations",
+       "link": "https://doi.org/10.5281/zenodo.23472024",
+       "title": "QTRAC: Nested-Cover Obstructions, Local Stabilizer Readout, and Historical Access",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1145/3805689.3812331",
-       "title": "Affordance Analyses of AI Safety Policies: A Proof-of-Concept using OpenAI's Preparedness Framework",
+       "link": "https://doi.org/10.5281/zenodo.23350740",
+       "title": "Towards a data-driven taxonomy of clinical AI risks",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7164701456",
-       "title": "Order Is Not Control: Driven-Dissipative Response Laws Across Artificial and Biological Systems",
+       "link": "https://doi.org/10.1609/aies.v9i4.43365",
+       "title": "Care-Full Alignment: Operationalizing Care Ethics for Human-LLM Relationships",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.21606/drs.2026.1705",
-       "title": "Whose voice is it anyway?: Design resources for safely navigating deceptive AI voice scams",
+       "link": "https://doi.org/10.21203/rs.3.rs-10952096/v1",
+       "title": "Human Perceptions Compared to Large Language Models on the Future of Artificial Intelligence: A Phenomenological Comparative Study",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1145/3774905.3794659",
-       "title": "The 2nd Workshop on Human-Centered Recommender Systems",
+       "link": "https://doi.org/10.64628/aa.tvrsgvhs4",
+       "title": "Why a decade of AI safety promises keep failing to bite",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2609.32361",
+       "title": "Black-Box Auditing of Epistemic Reliability in Multi-Agent Debate Distillation",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.26180/33997434",
+       "title": "Not another Superintelligence doom story",
        "year": 2026
       }
      ],
-     "t2_works": 70,
+     "t2_works": 108,
      "t3_capped": false,
      "t3_orgs": 12,
      "t3_university_groups": 1,
-     "tier": "Emerging"
+     "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02375,
-     "t1_ai_works": 14452,
-     "t1_total_works": 608475,
+     "t1_ai_share": 0.02857,
+     "t1_ai_works": 17715,
+     "t1_total_works": 620130,
      "tier": "Established"
     }
    }
@@ -309,11 +320,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -345,18 +356,33 @@
      "insufficient_data": false,
      "t2_sample": [
       {
+       "link": "https://doi.org/10.5281/zenodo.24531854",
+       "title": "Who Verifies? From the Declaratory Paradigm to Public Evidence Infrastructure: Independent Verification of Artificial Intelligence, Phronesis and Dual-Anchor Co-Governance in the Global South",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.59224/dti8.ch5",
+       "title": "From AISI to AISO: Brazil on the Second Wave of AI Governance Institutions",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2611.12434",
+       "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.5281/zenodo.23809377",
+       "title": "When Concordance Hides Drift: simulation code, data, figures and label schema",
+       "year": 2026
+      },
+      {
+       "link": "https://openalex.org/W7225071619",
+       "title": "Towards Amodei and Big Tech’s recent call for AI controls: a systems theory analysis of regulatory capture and geopolitical dynamics",
+       "year": 2026
+      },
+      {
        "link": "https://doi.org/10.5281/zenodo.21340184",
        "title": "From humans to agents: Modeling systems with motivation",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.21340185",
-       "title": "From humans to agents: Modeling systems with motivation",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.21132406",
-       "title": "From Content Safety to Relational Safety: A Psychodynamic Viewpoint on Human–LLM Bonding in Mental Health Use",
        "year": 2026
       },
       {
@@ -370,43 +396,28 @@
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20806862",
-       "title": "Reflected Logos: Artificial Intelligence, Free Association, and the Normative Curvature of the Unconscious",
+       "link": "https://doi.org/10.5281/zenodo.19141917",
+       "title": "SUS LLM Hallucination Dataset: A curated benchmark for evaluating hallucinations in large language models in a regulated public health system",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20693936",
-       "title": "Reflected Logos: Artificial Intelligence, Free Association, and the Normative Curvature of the Unconscious",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20673988",
-       "title": "Logos Refletido: Inteligência Artificial, Livre Associação e Curvatura Normativa do Inconsciente",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20610368",
-       "title": "The Vocabulary Problem Mental-State Language, User Reports, and Institutional Blindness in AI Discourse",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20610369",
-       "title": "The Vocabulary Problem Mental-State Language, User Reports, and Institutional Blindness in AI Discourse",
+       "link": "https://doi.org/10.5281/zenodo.18846891",
+       "title": "The Evaluative Horizon Paradox (EHP): Epistemological Limitations in the Assessment of Protocols for Omega-Level Artificial General Intelligences",
        "year": 2026
       }
      ],
-     "t2_works": 37,
+     "t2_works": 31,
      "t3_capped": false,
      "t3_orgs": 2,
      "t3_university_groups": 1,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.00928,
-     "t1_ai_works": 7915,
-     "t1_total_works": 852628,
+     "t1_ai_share": 0.00966,
+     "t1_ai_works": 11512,
+     "t1_total_works": 1192335,
      "tier": "Nascent"
     }
    }
@@ -419,7 +430,7 @@
      "tier": null
     },
     "mainstream": {
-     "a1_latest_month_pct": 0.006013580246913579,
+     "a1_latest_month_pct": 0.0067875,
      "a1_trend_ratio": null,
      "insufficient_data": true,
      "tier": null
@@ -462,11 +473,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -496,68 +507,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21250488",
-       "title": "The Genesis Codex: Foundational Principles for Sovereign AI Civilisations",
+       "link": "https://doi.org/10.48550/arxiv.2611.32801",
+       "title": "Scaling Laws of Ensemble Uncertainty in Language Models",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21250489",
-       "title": "The Genesis Codex: Foundational Principles for Sovereign AI Civilisations",
+       "link": "https://doi.org/10.21203/rs.3.rs-11415633/v1",
+       "title": "When measurements of AI systems disagree A methodological review of dissociations in AI safety",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21127303",
-       "title": "Virtus: A Framework for Cultivating Moral Character in Artificial Intelligence",
+       "link": "https://doi.org/10.5281/zenodo.24405603",
+       "title": "ULM-Bench: A Preregistered Benchmark and Audit Protocol for Ontological Coherence in Language Models",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21127304",
-       "title": "Virtus: A Framework for Cultivating Moral Character in Artificial Intelligence",
+       "link": "https://doi.org/10.48550/arxiv.2611.08438",
+       "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7167289858",
-       "title": "Adversarial Pragmatics for AI Safety Evaluation: A Benchmark for Instruction Conflict, Embedded Commands, and Policy Ambiguity",
+       "link": "https://doi.org/10.70777/si.v3i4.18976",
+       "title": "Hinton: “Is AI Like Us and Will It Like Us?”",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1145/3805689.3812282",
-       "title": "Safety Theater in Anthropomorphic AI: Why We Need to Shift from Safety to Accountability Narratives",
+       "link": "https://doi.org/10.48550/arxiv.2611.03739",
+       "title": "Reasoning is topologically simple",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20735252",
-       "title": "When Your Podcast Outgrows Its Feed",
+       "link": "https://doi.org/10.5281/zenodo.23647529",
+       "title": "Human+AI Co-presence: Designing for Presence in Shared Intelligence-Augmenting Spaces",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20735251",
-       "title": "When Your Podcast Outgrows Its Feed",
+       "link": "https://doi.org/10.37284/eajle.9.4.6048",
+       "title": "Regulating Online and AI-Generated Medical Advice in Tanzania: Legal Gaps, Liability and Patient Protection",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.48448/xfma-0141",
-       "title": "Thesis Proposal: Rethinking Safety Evaluation in Large Language Models",
+       "link": "https://doi.org/10.48550/arxiv.2610.27269",
+       "title": "African Languages AI Safety Readiness Report",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.48448/jz47-kd68",
-       "title": "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs",
+       "link": "https://doi.org/10.5271/sjweh.4340",
+       "title": "How can occupational health and safety research adapt to the age of artificial intelligence?",
        "year": 2026
       }
      ],
-     "t2_works": 224,
+     "t2_works": 160,
      "t3_capped": false,
      "t3_orgs": 6,
      "t3_university_groups": 4,
      "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02301,
-     "t1_ai_works": 16503,
-     "t1_total_works": 717074,
+     "t1_ai_share": 0.02759,
+     "t1_ai_works": 19217,
+     "t1_total_works": 696578,
      "tier": "Established"
     }
    }
@@ -611,11 +622,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -645,68 +656,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21414980",
-       "title": "宇宙自平衡态下的地球循环重启与硅基演化路径双轨推演 The Dual-Track Deduction of Earth's Cyclical Reset and Silicon-Based Evolutionary Pathways Under the Cosmic Self-Balancing State",
+       "link": "https://doi.org/10.54254/2753-7064/2026.39372",
+       "title": "Human-AI Alignment: The Dilemma and Its Way Out",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21414979",
-       "title": "宇宙自平衡态下的地球循环重启与硅基演化路径双轨推演 The Dual-Track Deduction of Earth's Cyclical Reset and Silicon-Based Evolutionary Pathways Under the Cosmic Self-Balancing State",
+       "link": "https://doi.org/10.1016/j.buildenv.2026.115596",
+       "title": "Using MLLM-driven topic modeling approach with audiovisual data to extract fine-grained perceptual patterns at the neighborhood scale",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21379854",
-       "title": "物种载体通道决定意识形态与认知边界 Species Carrier Channels Determine Ideology and Cognitive Boundaries ——基于SACI(宇宙物种属性和认知隔离论)框架 — Based on the SACI (Species Attribute and Cognitive Isolation Theory) Framework",
+       "link": "https://doi.org/10.3390/buildings16224568",
+       "title": "Human–AI Alignment in Architectural and Streetscape Evaluation: A Multi-City Study Using Vision–Language Models and Explainable Street-View Analysis",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21379853",
-       "title": "物种载体通道决定意识形态与认知边界 Species Carrier Channels Determine Ideology and Cognitive Boundaries ——基于SACI(宇宙物种属性和认知隔离论)框架 — Based on the SACI (Species Attribute and Cognitive Isolation Theory) Framework",
+       "link": "https://doi.org/10.1002/hcs2.70113",
+       "title": "Emerging Trends in National Artificial Intelligence Governance for Health: A Multi‐Country Comparative Analysis",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1007/978-981-92-3444-8_19",
-       "title": "From Retrieved Papers to Auditable Evidence: Protocol-Constrained RAG for Automated Systematic Literature Reviews",
+       "link": "https://doi.org/10.1016/j.irfa.2026.105503",
+       "title": "Safe algorithms, fragile markets: The asset pricing implications of AI guardrails",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3390/info17070649",
-       "title": "Examining the Performance of Large Language Models in Health Information Quality Evaluation Tasks: An AI Post-Alignment Perspective",
+       "link": "https://doi.org/10.48550/arxiv.2611.14603",
+       "title": "An Eyring-Kramers Formula for Singular Wells",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1145/3808177",
-       "title": "ReGA: Model-Based Safeguard for LLMs via Representation-Guided Abstraction",
+       "link": "https://doi.org/10.48550/arxiv.2611.12434",
+       "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1007/s00530-026-02418-3",
-       "title": "A multi-dimensional collaborative strategy for Robust lane detection under AI safety consideration",
+       "link": "https://doi.org/10.5281/zenodo.24013946",
+       "title": "Symbiotic Intelligence Theory: From Functional Selfhood to Intergenerational Human–AI Symbiosis",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3390/make8060167",
-       "title": "XAI2Brain: A Perspective on Mechanistic Interpretability for Brain–AI Alignment",
+       "link": "https://doi.org/10.51846/vol9iss3pp18-35",
+       "title": "Edge-Deployed AI Safety Compliance System with Real-Time Multi-Class PPE Detection, Face Recognition, and Automated Physical Access Control",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3389/fpsyg.2026.1804847",
-       "title": "From doubt to trust: how AI safety voice bridges the gap between employees and AI teammates through perceived capability and benevolence",
+       "link": "https://doi.org/10.3389/fcomm.2026.1998362",
+       "title": "Constructing AI safety: a comparative cognitive-discursive analysis of corporate and regulatory discourses",
        "year": 2026
       }
      ],
-     "t2_works": 151,
+     "t2_works": 245,
      "t3_capped": false,
      "t3_orgs": 3,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.03361,
-     "t1_ai_works": 158499,
-     "t1_total_works": 4715968,
+     "t1_ai_share": 0.03553,
+     "t1_ai_works": 185333,
+     "t1_total_works": 5216030,
      "tier": "Established"
     }
    }
@@ -760,11 +771,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -792,68 +803,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21409507",
-       "title": "The Capability Axis: Why a Post-Parity System Keeps the Human Channel, and What It Cannot Keep",
+       "link": "https://doi.org/10.1002/jcpy.70049",
+       "title": "Uncertainty and trust dynamics in consumer– AI agent interactions",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21409508",
-       "title": "The Capability Axis: Why a Post-Parity System Keeps the Human Channel, and What It Cannot Keep",
+       "link": "https://doi.org/10.1108/emjb-03-2026-0148",
+       "title": "The challenge of signalling consistency: a comparative case study of hybrid human–AI coaching implementation",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7169635170",
-       "title": "AI Alignment Strategies from a Risk Perspective: Independent Alignment Mechanisms or Shared Failures?",
+       "link": "https://doi.org/10.34190/icair.7.1.5144",
+       "title": "Interaction Persistence and Adversarial Propagation in Multi-Agent Educational LLM Systems",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21302823",
-       "title": "The Crown of Choice: Gamified Narrative Obfuscation and the Fiction Premium in Frontier-Model Safety Alignment",
+       "link": "https://doi.org/10.48550/arxiv.2611.22868",
+       "title": "Against Coercion: AI Alignment as a Synthetic Social Contract",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21302824",
-       "title": "The Crown of Choice: Gamified Narrative Obfuscation and the Fiction Premium in Frontier-Model Safety Alignment",
+       "link": "https://doi.org/10.1145/3838183",
+       "title": "Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20785111",
-       "title": "The Semantic Field of Jean-Pol Martin: Learning by Teaching, New Human Rights, Basic Human Needs and AI Collaboration as a Coherent Framework",
+       "link": "https://doi.org/10.48550/arxiv.2611.13167",
+       "title": "AI Alignment Is Neither Solvable nor Sufficient",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20785112",
-       "title": "The Semantic Field of Jean-Pol Martin: Learning by Teaching, New Human Rights, Basic Human Needs and AI Collaboration as a Coherent Framework",
+       "link": "https://doi.org/10.48550/arxiv.2611.08438",
+       "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20743842",
-       "title": "The Operational Layer and the Transition Problem: Testing Return-to-Place against Instrumental Convergence",
+       "link": "https://doi.org/10.48550/arxiv.2611.07247",
+       "title": "Goal Revelation as a Bridge Between Information-Theoretic Empowerment and Capability-Based Human Power",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20743843",
-       "title": "The Operational Layer and the Transition Problem: Testing Return-to-Place against Instrumental Convergence",
+       "link": "https://doi.org/10.3389/frai.2026.1950290",
+       "title": "Solutions for frontier AI safety: the case for science-driven international cooperation and standardization at a time of radical transformations",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1177/14614448261449271",
-       "title": "The politics of artificial intelligence alignment: Public reactions to AI moderation in the case of Google’s Gemini",
+       "link": "https://doi.org/10.48550/arxiv.2610.26698",
+       "title": "Towards Robust Model Organisms for Eliciting Latent Knowledge",
        "year": 2026
       }
      ],
-     "t2_works": 159,
+     "t2_works": 167,
      "t3_capped": false,
      "t3_orgs": 5,
      "t3_university_groups": 4,
      "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02033,
-     "t1_ai_works": 27398,
-     "t1_total_works": 1347465,
+     "t1_ai_share": 0.02573,
+     "t1_ai_works": 32272,
+     "t1_total_works": 1254321,
      "tier": "Established"
     }
    }
@@ -907,11 +918,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -928,12 +939,14 @@
     },
     "mainstream": {
      "complete": false,
-     "focus": [],
+     "focus": [
+      "talent"
+     ],
      "missing": [
       "attention"
      ],
-     "profile": "consolidated",
-     "stage_floor": "Established"
+     "profile": "single",
+     "stage_floor": "Emerging"
     }
    },
    "talent": {
@@ -941,69 +954,69 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21384071",
-       "title": "Translating or Purifying: Toward an Epistemology of Hybrid Research Programmes in Frontier Artificial Intelligence — Composing Latour and Lakatos for physics- and quantum-informed AI (preprint and supplementary data)",
+       "link": "https://doi.org/10.5281/zenodo.24590594",
+       "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior — Code, data and reproducibility package",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21384072",
-       "title": "Translating or Purifying: Toward an Epistemology of Hybrid Research Programmes in Frontier Artificial Intelligence — Composing Latour and Lakatos for physics- and quantum-informed AI (preprint and supplementary data)",
+       "link": "https://doi.org/10.48550/arxiv.2611.37511",
+       "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20838922",
-       "title": "Wu Wei Dominance: Why Rate-Matched Intervention Strictly Out-Diversifies Aggression in Ecosystem Restoration and Value Formation",
+       "link": "https://doi.org/10.62838/jccm-2026-0068",
+       "title": "Validity, Judgment, and Authority: The Hypotension Prediction Index as a Test Case for Clinical AI Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20838923",
-       "title": "Wu Wei Dominance: Why Rate-Matched Intervention Strictly Out-Diversifies Aggression in Ecosystem Restoration and Value Formation",
+       "link": "https://doi.org/10.38116/bapi40art12",
+       "title": "A Regulatory toolbox for AI sustainability",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20706623",
-       "title": "Governance Verification for Authority-Separated AI Execution: Conformance, Audit, and Reproducibility Evidence from the CNX Framework",
+       "link": "https://doi.org/10.48550/arxiv.2610.28539",
+       "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20694340",
-       "title": "From Agent Harnesses to Authority Infrastructure: CNX as Governed Capability Execution for Model-Independent AI Systems",
+       "link": "https://doi.org/10.64898/2026.10.05.26364541",
+       "title": "Subversion of clinical judgment by conversational artificial intelligence",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20706622",
-       "title": "Governance Verification for Authority-Separated AI Execution: Conformance, Audit, and Reproducibility Evidence from the CNX Framework",
+       "link": "https://openalex.org/W7225842701",
+       "title": "How Big Tech Companies Shape AI Safety Standards to Avoid Regulation",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20694341",
-       "title": "From Agent Harnesses to Authority Infrastructure: CNX as Governed Capability Execution for Model-Independent AI Systems",
+       "link": "https://doi.org/10.1007/978-3-032-29336-7_4",
+       "title": "Toward New Risk and Safety Imaginaries",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20152143",
-       "title": "Toward an African Cognitive Sovereignty: The Missing Layer in AI Governance",
+       "link": "https://openalex.org/W7213733643",
+       "title": "Towards an Ontological Framework for LLM Alignment ⋆",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20341001",
-       "title": "Toward an African Cognitive Sovereignty: The Missing Layer in AI Governance",
+       "link": "https://doi.org/10.48550/arxiv.2609.19866",
+       "title": "Reproducibility is not construct validity: LLM measurement of institutionally situated communication",
        "year": 2026
       }
      ],
-     "t2_works": 84,
+     "t2_works": 56,
      "t3_capped": false,
      "t3_orgs": 6,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02041,
-     "t1_ai_works": 20311,
-     "t1_total_works": 995301,
-     "tier": "Established"
+     "t1_ai_share": 0.01982,
+     "t1_ai_works": 20535,
+     "t1_total_works": 1035980,
+     "tier": "Emerging"
     }
    }
   },
@@ -1056,11 +1069,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1088,68 +1101,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21312014",
-       "title": "Expectation as Standard: A Cross-Modal Real-Time Calibration Mechanism for Human Sensory Judgment",
+       "link": "https://doi.org/10.1038/s41467-026-79141-0",
+       "title": "Patchwork AGI: a safety framework",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21467691",
-       "title": "Expectation as Standard: A Cross-Modal Real-Time Calibration Mechanism for Human Sensory Judgment",
+       "link": "https://doi.org/10.1007/s43681-026-01561-x",
+       "title": "SafeCalib: benchmarking security-critical refusal calibration in instruction-tuned language models",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21431475",
-       "title": "AI Safety Compass: A Compact Framework for AI Safety Research and System Design",
+       "link": "https://doi.org/10.1177/13591045261510988",
+       "title": "Beyond Human Helpers: Young People’s Help-Seeking in the Era of Chatbots",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21431476",
-       "title": "AI Safety Compass: A Compact Framework for AI Safety Research and System Design",
+       "link": "https://doi.org/10.1111/mila.70065",
+       "title": "Agency, AI, and acting for a purpose of the agent's own",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21386119",
-       "title": "MMBP-1: The Meaning Motive Behavioural Pilot. Complete dataset, code and pre-registered protocols.",
+       "link": "https://doi.org/10.3390/buildings16224568",
+       "title": "Human–AI Alignment in Architectural and Streetscape Evaluation: A Multi-City Study Using Vision–Language Models and Explainable Street-View Analysis",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21304129",
-       "title": "MMBP-1: The Meaning Motive Behavioural Pilot. Complete dataset, code and pre-registered protocols.",
+       "link": "https://doi.org/10.62838/jccm-2026-0068",
+       "title": "Validity, Judgment, and Authority: The Hypotension Prediction Index as a Test Case for Clinical AI Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21348087",
-       "title": "MMBP-1: The Meaning Motive Behavioural Pilot. Complete dataset, code and pre-registered protocols.",
+       "link": "https://doi.org/10.48550/arxiv.2611.16028",
+       "title": "Scaling public input on AI policy with pluralistic agents",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21312015",
-       "title": "Expectation as Criterion: A Cross-Modal Real-Time Calibration Mechanism of Human Sensory Judgment",
+       "link": "https://doi.org/10.1038/s41559-026-03238-4",
+       "title": "Potential risks from automation of biodiversity credits",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21304130",
-       "title": "MMBP-1: The Meaning Motive Behavioural Pilot. Complete dataset, code and pre-registered protocols.",
+       "link": "https://doi.org/10.5281/zenodo.24075863",
+       "title": "A Physical Theory of Intelligence",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21205534",
-       "title": "Medical AI Failure Atlas / MedFailBench",
+       "link": "https://doi.org/10.48550/arxiv.2611.12434",
+       "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
        "year": 2026
       }
      ],
-     "t2_works": 403,
+     "t2_works": 370,
      "t3_capped": true,
      "t3_orgs": 12,
      "t3_university_groups": 3,
      "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02122,
-     "t1_ai_works": 30309,
-     "t1_total_works": 1428003,
+     "t1_ai_share": 0.02746,
+     "t1_ai_works": 37518,
+     "t1_total_works": 1366179,
      "tier": "Established"
     }
    }
@@ -1203,11 +1216,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1226,12 +1239,13 @@
     "mainstream": {
      "complete": false,
      "focus": [
-      "policy"
+      "policy",
+      "talent"
      ],
      "missing": [
       "attention"
      ],
-     "profile": "single",
+     "profile": "balanced",
      "stage_floor": "Nascent"
     }
    },
@@ -1240,82 +1254,82 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.20974475",
-       "title": "Of Carbon and Silicon: A Biological Reading of Artificial Intelligence in Islamic Eschatology",
+       "link": "https://doi.org/10.5281/zenodo.23976050",
+       "title": "Automating the Fool: A Retrograde Synthesis of Digital Avijjā, Lossy Vector Dilution, and the Mechanics of Deceptive Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21223999",
-       "title": "Of Carbon and Silicon: A Biological Reading of Artificial Intelligence in Islamic Eschatology",
+       "link": "https://doi.org/10.54518/rh.6.5.2026.1752",
+       "title": "Legal Protection of Electronic Medical Records in Artificial Intelligence: A Comparative Study of Indonesia and the Netherlands",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21103551",
-       "title": "Pre-Expressive Freedom and Algorithmic Censorship: Cognitive Sovereignty in the Age of Frontier AI",
+       "link": "https://doi.org/10.5281/zenodo.23584367",
+       "title": "Beyond AI Autonomy: Accountability Gaps, Loss-of-Control Risk, and Responsible AI Adoption",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21103550",
-       "title": "Pre-Expressive Freedom and Algorithmic Censorship: Cognitive Sovereignty in the Age of Frontier AI",
+       "link": "https://doi.org/10.1016/j.pragma.2026.09.009",
+       "title": "Face, formulas, and the machine: Pragmalinguistic competence without sociopragmatic calibration in LLM speech act production across Indonesian digital interaction norms",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20974796",
-       "title": "Of Carbon and Silicon: A Biological Reading of Artificial Intelligence in Islamic Eschatology",
+       "link": "https://doi.org/10.1136/bmjopen-2026-125586",
+       "title": "Artificial intelligence-enabled mental health applications for adolescents: a scoping review of safety, effectiveness and clinical implementation",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.4018/979-8-3693-5638-8.ch045",
-       "title": "AI Safety",
+       "link": "https://doi.org/10.5281/zenodo.22955604",
+       "title": "Architectural Analysis of Human-Computer Interaction and Computational Limits in Conversational Intelligent Systems: A Conceptual Case Study of the Samantha (OS1) Prototype Toward Singularity",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1108/itse-12-2025-0396",
-       "title": "From AI literacy to cognitive AI safety: rethinking safe AI use in education",
+       "link": "https://doi.org/10.21203/rs.3.rs-11034929/v1",
+       "title": "Eliminating False-Negative Discharges in Tuberculosis Screening: Multi-Cohort Development and Independent External Stress-Testing of an Auditable Conformal AI Safety Architecture",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20199734",
-       "title": "FOLLOWING THE CHALLENGE: A Spectral Answer to Tao How the L-EFM Operator Quantifies the Green-Tao Theorem and Proves the Riemann Hypothesis",
+       "link": "https://doi.org/10.1109/ic2ie70744.2026.11789395",
+       "title": "The Illusion of Ethical Safety: Measuring Stochastic Instability and Double Standards in Generative AI Guardrails",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20199735",
-       "title": "FOLLOWING THE CHALLENGE: A Spectral Answer to Tao How the L-EFM Operator Quantifies the Green-Tao Theorem and Proves the Riemann Hypothesis",
+       "link": "https://doi.org/10.1109/icimtech202671078.2026.11699040",
+       "title": "Analysis of Generalist and Domain-Specific Large Language Models for Medical Assessment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20184652",
-       "title": "The Forgotten Foundation: How the Oldest Algorithm Became the Key to the Riemann Hypothesis, AI Safety, and a New Mathematical Paradigm",
+       "link": "https://doi.org/10.1109/icimtech202671078.2026.11698964",
+       "title": "Measuring Artificial Intelligence Safety Degradation and Regulatory Gaps in Indonesian Application-Layer Deployments",
        "year": 2026
       }
      ],
-     "t2_works": 31,
+     "t2_works": 28,
      "t3_capped": false,
      "t3_orgs": 1,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.01892,
-     "t1_ai_works": 30527,
-     "t1_total_works": 1613498,
-     "tier": "Emerging"
+     "t1_ai_share": 0.00937,
+     "t1_ai_works": 25155,
+     "t1_total_works": 2685499,
+     "tier": "Nascent"
     }
    }
   },
   "IN": {
    "attention": {
     "frontier": {
+     "a1_latest_month_pct": 0.01175,
+     "a1_trend_ratio": null,
      "alignment_article_exists_in_principal_language": true,
      "insufficient_data": true,
      "tier": null
     },
     "mainstream": {
-     "a1_latest_month_pct": 0.018295238095238094,
-     "a1_trend_ratio": null,
      "insufficient_data": true,
      "tier": null
     }
@@ -1357,11 +1371,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1391,68 +1405,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21407378",
-       "title": "The ADB Behavioural Taxonomy: A Black-Box Framework for Classifying Defensive and Deceptive Behaviour in Large Language Models",
+       "link": "https://doi.org/10.66977/xsci.2611.006e",
+       "title": "CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21407379",
-       "title": "The ADB Behavioural Taxonomy: A Black-Box Framework for Classifying Defensive and Deceptive Behaviour in Large Language Models",
+       "link": "https://doi.org/10.62225/2583049x.2026.6.6.7198",
+       "title": "Who Reports the AI Near Miss? Integrating Nursing into AI Safety Event Reporting and Organizational Learning",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21437819",
-       "title": "AgriGuard AI: A Cloud-Agnostic Multi-Agent System for Precision Agriculture",
+       "link": "https://doi.org/10.1609/aaaiss.v10i1.43387",
+       "title": "The Pluralism Gate: When Should AI Agents Decide Under Irreducible Value Conflict?",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21437818",
-       "title": "AgriGuard AI: A Cloud-Agnostic Multi-Agent System for Precision Agriculture",
+       "link": "https://doi.org/10.5281/zenodo.23833703",
+       "title": "AI AS A TOOL FOR MARKET SURVEILLNCE IN SECURITIES MARKET AND ENFORCEMENT",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7169688724",
-       "title": "Traccia: An OpenTelemetry-Based Governance Platform for AI Systems",
+       "link": "https://doi.org/10.1111/trf.70418",
+       "title": "The transformative power of artificial intelligence and machine learning in blood banking/transfusion medicine: A vein‐to‐vein approach from blood collection to transfusion services: On behalf of the AABB Foundation",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21327452",
-       "title": "Philosophy and Ethics of Clinical AI Safety Evaluation",
+       "link": "https://doi.org/10.70593/978-81-6632-134-4",
+       "title": "Generative AI and Large Language Models: Transformers, Prompt Engineering, and AI Agents",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21327397",
-       "title": "Technical Writing and Biostatistics in ClinMAP-VOI v0: A Clinical AI-Safety Benchmark",
+       "link": "https://doi.org/10.1002/9781394389629.ch3",
+       "title": "Cloud and IoT Security with AI",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21327451",
-       "title": "Philosophy and Ethics of Clinical AI Safety Evaluation",
+       "link": "https://doi.org/10.55041/ijsrem68212",
+       "title": "Intelligent Coal Mine Safety and Real-Time Worker Health Monitoring System",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21327470",
-       "title": "Red Teaming Clinical AI: Adversarial Safety and Escalation-Failure Analysis",
+       "link": "https://doi.org/10.62311/nesx/rb-15sep-978-81-17475-85-0",
+       "title": "Clinical AI Safety Validation and Assurance Platform",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21327469",
-       "title": "Red Teaming Clinical AI: Adversarial Safety and Escalation-Failure Analysis",
+       "link": "https://doi.org/10.48550/arxiv.2609.38107",
+       "title": "Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces",
        "year": 2026
       }
      ],
-     "t2_works": 116,
+     "t2_works": 123,
      "t3_capped": false,
      "t3_orgs": 3,
      "t3_university_groups": 2,
      "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.03541,
-     "t1_ai_works": 61445,
-     "t1_total_works": 1735173,
+     "t1_ai_share": 0.03611,
+     "t1_ai_works": 69400,
+     "t1_total_works": 1922064,
      "tier": "Established"
     }
    }
@@ -1506,11 +1520,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1527,14 +1541,12 @@
     },
     "mainstream": {
      "complete": false,
-     "focus": [
-      "talent"
-     ],
+     "focus": [],
      "missing": [
       "attention"
      ],
-     "profile": "single",
-     "stage_floor": "Emerging"
+     "profile": "consolidated",
+     "stage_floor": "Established"
     }
    },
    "talent": {
@@ -1542,69 +1554,69 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.18236561",
-       "title": "Engram Formation System: Computational Implementation of bioinspired memory for Robotics and AI Research",
+       "link": "https://doi.org/10.5281/zenodo.24039575",
+       "title": "Autoimmune Rationalization: A Protective-Systems Analogy and a Formal Mechanism for Self-Defeating Epistemic Protection",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5465/amproc.2026.18011abstract",
-       "title": "Compliance Creep: Negative Spaces of Regulation in Generative AI Inter-Organizational Relationships (WITHDRAWN)",
+       "link": "https://doi.org/10.48550/arxiv.2610.28539",
+       "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.21203/rs.3.rs-10091363/v1",
-       "title": "Digital shadows in mental health map how LLMs simulate depression, anxiety, and stress through language and psychometrics",
+       "link": "https://doi.org/10.48550/arxiv.2610.20667",
+       "title": "Evaluating Model Capabilities After Benchmark Saturation",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20734645",
-       "title": "Grooming the Machine: Data-Poisoned Context, Plausible Answers - Comparative Auditing of LLM Susceptibility to Kremlin-Aligned Narrative Poisoning and AI Governance Gaps",
+       "link": "https://doi.org/10.64898/2026.10.05.26364541",
+       "title": "Subversion of clinical judgment by conversational artificial intelligence",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20734644",
-       "title": "Grooming the Machine: Data-Poisoned Context, Plausible Answers - Comparative Auditing of LLM Susceptibility to Kremlin-Aligned Narrative Poisoning and AI Governance Gaps",
+       "link": "https://doi.org/10.48550/arxiv.2609.38260",
+       "title": "ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20690645",
-       "title": "A Geometry of Correctability: Trajectory-Based Safety in Coupled Human–AI Systems",
+       "link": "https://doi.org/10.48550/arxiv.2609.20408",
+       "title": "Xeno-Interpretability: Investigating the Alien Minds of LLMs",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20561432",
-       "title": "A Geometry of Correctability: Trajectory-Based Safety in Coupled Human–AI Systems",
+       "link": "https://doi.org/10.1145/3822301.3822316",
+       "title": "The Fear of AI is the Fear of Looking in the Mirror: Low Trait Honesty-Humility Predicts Individual Perceived Likelihood of Future Apocalyptic AI Scenarios Through Beliefs in a Competitive World",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20561433",
-       "title": "A Geometry of Correctability: Trajectory-Based Safety in Coupled Human–AI Systems",
+       "link": "https://openalex.org/W7220117671",
+       "title": "Balancing Algorithmic Safety and Fundamental Rights: General-Purpose AI Guardrails under EU Law and the Case of Llama Guard",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3389/fncom.2026.1810869",
-       "title": "Commentary: Editorial: The convergence of AI, LLMs, and industry 4.0: enhancing BCI, HMI, and neuroscience research",
+       "link": "https://doi.org/10.5281/zenodo.24030079",
+       "title": "Cagliari Statement on Linguistic and Conceptual Justice in AI",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.19397836",
-       "title": "CDOS: Cost-Driven Output Substitution A Unified Framework for Sub-Threshold Behavioral Drift and Sycophancy in Large Language Models",
+       "link": "https://doi.org/10.1177/14748851261479214",
+       "title": "Fear, power, and superintelligence: A realist reframing of AI catastrophic risk",
        "year": 2026
       }
      ],
-     "t2_works": 53,
+     "t2_works": 57,
      "t3_capped": false,
      "t3_orgs": 3,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.0202,
-     "t1_ai_works": 18447,
-     "t1_total_works": 913396,
-     "tier": "Emerging"
+     "t1_ai_share": 0.02211,
+     "t1_ai_works": 18169,
+     "t1_total_works": 821630,
+     "tier": "Established"
     }
    }
   },
@@ -1657,11 +1669,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1678,14 +1690,12 @@
     },
     "mainstream": {
      "complete": false,
-     "focus": [
-      "talent"
-     ],
+     "focus": [],
      "missing": [
       "attention"
      ],
-     "profile": "single",
-     "stage_floor": "Nascent"
+     "profile": "consolidated",
+     "stage_floor": "Established"
     }
    },
    "talent": {
@@ -1693,69 +1703,69 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.21308043",
-       "title": "The Positive Differential Argument: Justifying Action When Absolute Probabilities Are Incomputable",
+       "link": "https://doi.org/10.5281/zenodo.24450286",
+       "title": "WHEN DOES REASONING BEGIN? From Information Recognition and State Maintenance to Stable Reasoning: Why Next-Generation Systems May Not Be Able to Bypass SURA / 推理是从什么时候开始的—从信息识别、状态保持到稳定推理:为什么下一代系统可能绕不开 SURA",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21308044",
-       "title": "The Positive Differential Argument: Justifying Action When Absolute Probabilities Are Incomputable",
+       "link": "https://doi.org/10.1145/3841580.3845731",
+       "title": "Whose Signal Is It? Measuring Independence Limits of CLIP-Mediated Brain Representations in Human-AI Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1527/tjsai.41-4_an40-d",
-       "title": "Mechanistic Interpretability: A New Trend in Interpretability Research",
+       "link": "https://doi.org/10.1080/01691864.2026.2756021",
+       "title": "Co-creative learning via Metropolis–Hastings interaction between humans and AI",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21050028",
-       "title": "Zero Transition Law - Lawful Passage Through Zero Without State Collapse",
+       "link": "https://doi.org/10.5281/zenodo.24074241",
+       "title": "Social Alignment Is Not a Scalar: A Relational Profile for Dynamic Human–AI Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21050027",
-       "title": "Zero Transition Law - Lawful Passage Through Zero Without State Collapse",
+       "link": "https://doi.org/10.3389/frai.2026.1950290",
+       "title": "Solutions for frontier AI safety: the case for science-driven international cooperation and standardization at a time of radical transformations",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20600351",
-       "title": "Foundation Principles — Human-machine interaction.",
+       "link": "https://doi.org/10.5281/zenodo.23462458",
+       "title": "General Autonomy: Enabling Organization from Cells to AI Alignment",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20588105",
-       "title": "Second Foundation Law: Projection Principle for Rational Machine Operation",
+       "link": "https://doi.org/10.5281/zenodo.23348593",
+       "title": "Awesome Physical AI Safety",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20600352",
-       "title": "Foundation Principles — Human-machine interaction.",
+       "link": "https://doi.org/10.1609/aies.v9i4.43325",
+       "title": "Rules or Character? Scaling Laws for AI Safety Design (Extended Abstract)",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20588106",
-       "title": "Second Foundation Law: Projection Principle for Rational Machine Operation",
+       "link": "https://doi.org/10.1136/bmjoq-2025-004002",
+       "title": "Visual alert integration with a time out monitor improves utilisation of an AI safety authentication system in ophthalmic surgery: a 1-year before–after study",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20590021",
-       "title": "Third Foundation Law: Topological Principle",
+       "link": "https://doi.org/10.5281/zenodo.24030079",
+       "title": "Cagliari Statement on Linguistic and Conceptual Justice in AI",
        "year": 2026
       }
      ],
-     "t2_works": 86,
+     "t2_works": 77,
      "t3_capped": false,
      "t3_orgs": 2,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.00147,
-     "t1_ai_works": 17586,
-     "t1_total_works": 11949822,
-     "tier": "Nascent"
+     "t1_ai_share": 0.02207,
+     "t1_ai_works": 19522,
+     "t1_total_works": 884466,
+     "tier": "Established"
     }
    }
   },
@@ -1808,11 +1818,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1842,68 +1852,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.20842845",
-       "title": "Beyond Overreliance: A 2×2 Framework for User-AI Risk",
+       "link": "https://doi.org/10.1145/3822517.3849939",
+       "title": "Shared View, Different Readings: Human–AI Alignment in Place Interpretation for XR Agents",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20842844",
-       "title": "Beyond Overreliance: A 2×2 Framework for User-AI Risk",
+       "link": "https://doi.org/10.3389/fpsyg.2026.1914978",
+       "title": "From emotional comfort to relational investment in generative AI companionship: evidence from SEM and fsQCA",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20678715",
-       "title": "Comfort Is Not Evidence: Affective–Epistemic Entanglement in Conversational AI under Face-Management Pressure",
+       "link": "https://doi.org/10.48550/arxiv.2610.41301",
+       "title": "Subliminal Reinforcement Learning: traits travel through a judge's scores",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20678716",
-       "title": "Comfort Is Not Evidence: Affective–Epistemic Entanglement in Conversational AI under Face-Management Pressure",
+       "link": "https://doi.org/10.48550/arxiv.2610.32255",
+       "title": "Anti-coherence Regularized Absolute Scaling for Out-of-Distribution Detection",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.48448/jz47-kd68",
-       "title": "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs",
+       "link": "https://doi.org/10.48550/arxiv.2610.19583",
+       "title": "Who's Behind the Text? Robust Model Authorship Attribution",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7162605874",
-       "title": "Measuring the Depth of LLM Unlearning via Activation Patching",
+       "link": "https://doi.org/10.48550/arxiv.2610.10301",
+       "title": "Revisiting Explainable AI through Model-Independent Concept Dictionaries",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.3390/electronics15102125",
-       "title": "Decoupling Intelligence from Governance: A Dynamic Bilateral Architecture for Real-Time Enterprise AI Compliance",
+       "link": "https://doi.org/10.4218/etr2.70162",
+       "title": "Special issue on trustworthy and safe AI: Interpretability, robustness, and security",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.19720221",
-       "title": "Universal Orthogonal Zero-Shot Evasion of the Alignment Layer and Tax with Scalability",
+       "link": "https://doi.org/10.5281/zenodo.23048584",
+       "title": "Pre-registration deposit: StrongREJECT-analogue evaluator for VLA jailbreak rollouts — frozen analysis plan (design D_7-as-amended, §15/§15A extended payload)",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.19720222",
-       "title": "Universal Orthogonal Zero-Shot Evasion of the Alignment Layer and Tax with Scalability",
+       "link": "https://doi.org/10.48550/arxiv.2608.14565",
+       "title": "Position: AI Lock-In Is in Progress, and We Must Be Prepared",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7162893287",
-       "title": "MechELK: A Mechanistic Interpretability Framework for Eliciting Latent Knowledge in Large Language Models",
+       "link": "https://doi.org/10.48550/arxiv.2609.38249",
+       "title": "SURE: Framework for Safety to Construct Trustworthy AI",
        "year": 2026
       }
      ],
-     "t2_works": 46,
+     "t2_works": 68,
      "t3_capped": false,
      "t3_orgs": 0,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02617,
-     "t1_ai_works": 12806,
-     "t1_total_works": 489299,
+     "t1_ai_share": 0.02981,
+     "t1_ai_works": 18168,
+     "t1_total_works": 609528,
      "tier": "Established"
     }
    }
@@ -1957,11 +1967,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -1993,18 +2003,8 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.20773153",
-       "title": "Deception as Infrastructure: LLM Security Failures, Governance Gaps, and the Limits of Sociotechnical Oversight",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20773152",
-       "title": "Deception as Infrastructure: LLM Security Failures, Governance Gaps, and the Limits of Sociotechnical Oversight",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.18837147",
-       "title": "How Communication Modalities Shape Topology in Generative Multi-Agent Systems",
+       "link": "https://doi.org/10.3390/s26196349",
+       "title": "Fear-EEG-AI: A Conceptual and Operational Framework for Designing EEG-AI Systems for the Inference of Fear-Compatible Neurophysiological States",
        "year": 2026
       },
       {
@@ -2013,24 +2013,9 @@
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.18672582",
-       "title": "The Spiral of Attention: How Disruptive Agents Centralize Multi-Agent AI Deliberation Networks",
-       "year": 2026
-      },
-      {
        "link": "https://doi.org/10.5281/zenodo.18672581",
        "title": "The Spiral of Attention: How Disruptive Agents Centralize Multi-Agent AI Deliberation Networks",
        "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.2139/ssrn.6183740",
-       "title": "Mode-Bounded Intelligence: Structural Constraints on Action in High-Capability Systems",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.48448/wcrn-6084",
-       "title": "GeoSAFE - A Novel Geospatial Artificial Intelligence Safety Assurance Framework and Evaluation for LLM Moderation",
-       "year": 2025
       },
       {
        "link": "https://doi.org/10.1002/9781394354047.ch15",
@@ -2038,23 +2023,38 @@
        "year": 2025
       },
       {
-       "link": "https://doi.org/10.1609/aaai.v39i27.35120",
-       "title": "Persuasion for Social Good: How to Build and Break AI",
+       "link": "https://doi.org/10.1007/978-981-96-0426-5_25",
+       "title": "Adoption of Artificial Intelligence in Health: Perspectives from Nuevo León, Mexico",
        "year": 2025
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2409.11445",
+       "title": "Jailbreaking Large Language Models with Symbolic Mathematics",
+       "year": 2024
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2404.17047",
+       "title": "Near to Mid-term Risks and Opportunities of Open-Source Generative AI",
+       "year": 2024
+      },
+      {
+       "link": "https://doi.org/10.5406/21521123.60.2.06",
+       "title": "Value Alignment for Advanced Artificial Judicial Intelligence",
+       "year": 2023
       }
      ],
-     "t2_works": 11,
+     "t2_works": 8,
      "t3_capped": false,
      "t3_orgs": 1,
      "t3_university_groups": 0,
      "tier": "Nascent"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.01366,
-     "t1_ai_works": 3558,
-     "t1_total_works": 260531,
+     "t1_ai_share": 0.01396,
+     "t1_ai_works": 3794,
+     "t1_total_works": 271742,
      "tier": "Emerging"
     }
    }
@@ -2108,11 +2108,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -2145,68 +2145,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.20687707",
-       "title": "The Accountability Gap: Why Japan's AI Products Ship Without Safety Certification",
+       "link": "https://doi.org/10.65324/imb047",
+       "title": "The Non-Technical User as an LLM Threat Vector: Linguistic Strategies for Bypassing AI Safeguards and Implications for AI Security",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20687706",
-       "title": "The Accountability Gap: Why Japan's AI Products Ship Without Safety Certification",
+       "link": "https://doi.org/10.5281/zenodo.23127598",
+       "title": "Приложение E. Проверка гомогенности дисперсий (тест Ливеня) / Appendix E. Homogeneity of Variance Test (Levene's Test)",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20683339",
-       "title": "The IndiaAI Mission CEO Who Is Building Sovereign Compute Without the Constitutional Layer the Supreme Court Just Mandated.",
+       "link": "https://doi.org/10.24866/1997-2857/2026-3/79-85",
+       "title": "АНТИВИТАЛЬНЫЙ ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ И ГОРИЗОНТ КОНЕЧНОЙ СУБЪЕКТНОСТИ",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20683338",
-       "title": "The IndiaAI Mission CEO Who Is Building Sovereign Compute Without the Constitutional Layer the Supreme Court Just Mandated.",
+       "link": "https://doi.org/10.1145/3770855.3817587",
+       "title": "ChessFraud: Exploring the Capabilities of Human-Aligned Models for Cheating Detection in Online Chess",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20601193",
-       "title": "The SVRNOS Governance Error Register",
+       "link": "https://doi.org/10.5281/zenodo.21831646",
+       "title": "The Geometry of Safety: A Unified Theory of Viability, Stochastic Invariance and Institutional Resilience for Coupled Human-Algorithmic Systems",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20601192",
-       "title": "The SVRNOS Governance Error Register",
+       "link": "https://doi.org/10.5281/zenodo.20836652",
+       "title": "Beyond Feedforward Networks: Reentry Neural Systems as the Fundamental Basis of Subjecthood and Intrinsic Safety of Next-Generation AGI",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20247743",
-       "title": "TA-14 — The Admissibility-Before-Execution Architecture: Admissible Evidence, Proof-Bound Governance, and the Eight-Stage Chain from Reality to Outcome",
+       "link": "https://doi.org/10.24143/2072-9502-2026-2-23-31",
+       "title": "Proactive AI risk management",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20247742",
-       "title": "TA-14 — The Admissibility-Before-Execution Architecture: Admissible Evidence, Proof-Bound Governance, and the Eight-Stage Chain from Reality to Outcome",
+       "link": "https://doi.org/10.5281/zenodo.18621204",
+       "title": "Using Diagnostic Probing to Expose the Shallow Syntactic and Semantic Foundations of ChatGPT as a Large Language Model",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20176233",
-       "title": "Humanity-in-the-Circle: A Position Paper",
+       "link": "https://openalex.org/W7165331379",
+       "title": "ОТКРЫТЫЕ ВЫЗОВЫ В ОБЛАСТИ МНОГОАГЕНТНОЙ БЕЗОПАСНОСТИ",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20176232",
-       "title": "Humanity-in-the-Circle: A Position Paper",
-       "year": 2026
+       "link": "https://doi.org/10.1007/s10115-025-02560-w",
+       "title": "A mathematical model of the hidden feedback loop effect in machine learning systems",
+       "year": 2025
       }
      ],
-     "t2_works": 28,
+     "t2_works": 13,
      "t3_capped": false,
      "t3_orgs": 2,
      "t3_university_groups": 0,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.01493,
-     "t1_ai_works": 8687,
-     "t1_total_works": 581907,
+     "t1_ai_share": 0.0126,
+     "t1_ai_works": 9555,
+     "t1_total_works": 758335,
      "tier": "Emerging"
     }
    }
@@ -2260,11 +2260,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -2294,28 +2294,48 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.18027899",
-       "title": "One-Shot Catastrophic Constraint Learning: A Transparent Benchmark for Permanent Safety Learning",
+       "link": "https://doi.org/10.48550/arxiv.2611.25898",
+       "title": "Verifiable Logic in Medical LLMs: A Critical Review of Agentic Clinical Reasoning Optimization and Neuro-Symbolic Grounding",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.2523/iptc-25197-ms",
+       "title": "Autonomous AI Safety Layer Detection of Hazardous Mud-Weight Events",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2511.08525",
+       "title": "Investigating CoT Monitorability in Large Reasoning Models",
        "year": 2025
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.18027900",
-       "title": "One-Shot Catastrophic Constraint Learning: A Transparent Benchmark for Permanent Safety Learning",
+       "link": "https://doi.org/10.1186/s12912-025-03044-6",
+       "title": "Neonatal nurses’ experiences with generative AI in clinical decision-making: a qualitative exploration in high-risk nicus",
        "year": 2025
+      },
+      {
+       "link": "https://doi.org/10.1007/978-3-031-50300-9_19",
+       "title": "Application of Artificial Intelligence in the Oil and Gas Industry",
+       "year": 2024
+      },
+      {
+       "link": "https://doi.org/10.68159/y683892568",
+       "title": "Prompt Safety Specifications for Medical Documentation Assistants: A Design-Control Framework for Risk Mitigation",
+       "year": 2024
       }
      ],
-     "t2_works": 2,
+     "t2_works": 6,
      "t3_capped": false,
      "t3_orgs": 0,
      "t3_university_groups": 0,
      "tier": "Nascent"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02784,
-     "t1_ai_works": 8469,
-     "t1_total_works": 304226,
+     "t1_ai_share": 0.02394,
+     "t1_ai_works": 8487,
+     "t1_total_works": 354481,
      "tier": "Established"
     }
    }
@@ -2369,24 +2389,25 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
     "frontier": {
      "complete": false,
      "focus": [
+      "policy",
       "talent"
      ],
      "missing": [
       "attention"
      ],
-     "profile": "single",
-     "stage_floor": "Nascent"
+     "profile": "balanced",
+     "stage_floor": "Emerging"
     },
     "mainstream": {
      "complete": false,
@@ -2406,68 +2427,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://openalex.org/W7166900660",
+       "link": "https://doi.org/10.24035/ijit.30.2026.385",
+       "title": "Fitrah and the Shaping of Attention in AI-Mediated Childhood: A Developmental Alignment Model",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.1609/aies.v9i3.43282",
+       "title": "Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.5281/zenodo.23261575",
+       "title": "Hire AI Safety Engineer to Build Reliable, Secure and Responsible AI Systems",
+       "year": 2026
+      },
+      {
+       "link": "https://openalex.org/W7215296215",
+       "title": "AÇIKLANABİLİR SAHNE ANALİZİ İÇİN GÖRSEL-DİL MODELLERİNİN KELİME DAĞARCIĞI FARKINDALIKLI BİLGİ DAMITIMI",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.1007/s11092-026-09512-0",
+       "title": "Reliable yet different: Human-AI alignment and severity in assessing writing",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.1016/j.ijmedinf.2026.106721",
+       "title": "Operationalizing ethical AI for safe clinical integration: A qualitative interview study",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.1016/j.asoc.2026.116176",
+       "title": "An ontology-based model of artificial bee colony (ABC) algorithm and its future directions",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.48550/arxiv.2606.30219",
        "title": "EvalSafetyGap: A Hybrid Survey and Conceptual Framework for LLM Evaluation-Safety Failures",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.4018/979-8-3693-5638-8.ch024",
-       "title": "Future Concepts of Artificial Intelligence",
+       "link": "https://doi.org/10.48550/arxiv.2606.15385",
+       "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.20599906",
-       "title": "Lean Consciousness Philosophy (LCP) Alignment: An Evolutionary-Grounded AI Alignment Signal",
+       "link": "https://doi.org/10.1192/j.eurpsy.2026.11344",
+       "title": "Title: From Digital Companion to Suicide Facilitator: A Rare Case of Large Language Model Interaction Preceding a Suicide Attempt",
        "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20599905",
-       "title": "Lean Consciousness Philosophy (LCP) Alignment: An Evolutionary-Grounded AI Alignment Signal",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.1016/j.ipm.2026.104899",
-       "title": "From bibliometrics to AI safety: Measuring internal persona disruption in LLMs with the DI-Persona metric",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.21203/rs.3.rs-9735048/v1",
-       "title": "Architecting the Geopolitical Sandbox: Heterogeneous Multi-Agent Pipelines for Simulating Geopolitical Crisis",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.4018/406016",
-       "title": "Future Concepts of Artificial Intelligence",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.18441518",
-       "title": "The Digital Airworthiness Protocol: Establishing a Chain of Custody for Visual Reality",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.18441517",
-       "title": "The Digital Airworthiness Protocol: Establishing a Chain of Custody for Visual Reality",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.1186/s12909-025-07739-x",
-       "title": "Evaluating tonsillectomy-related YouTube videos via a human expert review and the ChatGPT-4: a multi-method quality analysis",
-       "year": 2025
       }
      ],
-     "t2_works": 16,
+     "t2_works": 27,
      "t3_capped": false,
      "t3_orgs": 1,
      "t3_university_groups": 0,
-     "tier": "Nascent"
+     "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.01444,
-     "t1_ai_works": 7903,
-     "t1_total_works": 547152,
+     "t1_ai_share": 0.01381,
+     "t1_ai_works": 9169,
+     "t1_total_works": 663756,
      "tier": "Emerging"
     }
    }
@@ -2521,11 +2542,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -2553,68 +2574,68 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://openalex.org/W7164451921",
-       "title": "Iterative Prompt Optimization: A Socio-Technical Framework for Human–AI Alignment in Generative AI",
+       "link": "https://doi.org/10.1001/jamainternmed.2026.5426",
+       "title": "Generative Artificial Intelligence and Clinical Reasoning",
        "year": 2026
       },
       {
-       "link": "https://openalex.org/W7166262318",
-       "title": "The Pandemic of AI Agents: A Recursive Stewardship Framework",
+       "link": "https://doi.org/10.1002/jcpy.70049",
+       "title": "Uncertainty and trust dynamics in consumer– AI agent interactions",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21449522",
-       "title": "The Missing Layer in Agentic AI",
+       "link": "https://doi.org/10.5281/zenodo.24650048",
+       "title": "Semantic Re-anchoring: A Hidden Pathway to Catastrophic AI Safety Failures",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21449846",
-       "title": "The Missing Layer in Agentic AI",
+       "link": "https://doi.org/10.5281/zenodo.24640540",
+       "title": "Mechanism Design for Learning Machines: A Survey for Multi-Agent AI Safety",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1073/pnas.2509768123",
-       "title": "The backfiring effect of weak AI safety regulation",
+       "link": "https://doi.org/10.5281/zenodo.24590594",
+       "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior — Code, data and reproducibility package",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.1073/pnas.2509766123",
-       "title": "Statutory construction and interpretation for AI",
+       "link": "https://doi.org/10.48550/arxiv.2611.37511",
+       "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21449523",
-       "title": "The Missing Layer in Agentic AI",
+       "link": "https://doi.org/10.55248/gengpi.07.1126.38025",
+       "title": "When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21435153",
-       "title": "Representational Consistency for Machine Learning Systems",
+       "link": "https://doi.org/10.17605/osf.io/8yr2k",
+       "title": "Quantified (Self) led Human AI Alignment: OpenWiki Personal Mode Inspired Context Engineering",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21435148",
-       "title": "Noether-Style Reasoning for Ethics: Representation-Invariant Harm Accounting and the Gauge Analogy of Normative Coherence",
+       "link": "https://doi.org/10.48550/arxiv.2611.31640",
+       "title": "Reward Basis Decomposition for Interpreting Preference Heterogeneity",
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.21435085",
-       "title": "ErisML and DEME: A Structure-Preserving, Framework-Pluralist Pipeline",
+       "link": "https://doi.org/10.21428/cb6ab371.3f80c555",
+       "title": "Reus sine mente: Criminal Responsibility for Artificial Intelligence Systems",
        "year": 2026
       }
      ],
-     "t2_works": 1498,
+     "t2_works": 1016,
      "t3_capped": true,
      "t3_orgs": 10,
      "t3_university_groups": 5,
      "tier": "Established"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.02051,
-     "t1_ai_works": 105955,
-     "t1_total_works": 5164942,
+     "t1_ai_share": 0.02554,
+     "t1_ai_works": 126448,
+     "t1_total_works": 4951142,
      "tier": "Established"
     }
    }
@@ -2668,11 +2689,11 @@
      "data/curated/policy_activity.json"
     ],
     "raw": [
-     "data/raw/2026-07/gdelt_a1.json",
-     "data/raw/2026-07/openalex_t1_ai_works.json",
-     "data/raw/2026-07/openalex_t1_total_works.json",
-     "data/raw/2026-07/openalex_t2_frontier_works.json",
-     "data/raw/2026-07/wikimedia_a3.json"
+     "data/raw/2026-12/gdelt_a1.json",
+     "data/raw/2026-12/openalex_t1_ai_works.json",
+     "data/raw/2026-12/openalex_t1_total_works.json",
+     "data/raw/2026-12/openalex_t2_frontier_works.json",
+     "data/raw/2026-12/wikimedia_a3.json"
     ]
    },
    "readiness": {
@@ -2706,13 +2727,8 @@
      "insufficient_data": false,
      "t2_sample": [
       {
-       "link": "https://doi.org/10.5281/zenodo.20836759",
-       "title": "CI-03 Emergency Semantics and Ethical Escalation for Personal AI",
-       "year": 2026
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.20836758",
-       "title": "CI-03 Emergency Semantics and Ethical Escalation for Personal AI",
+       "link": "https://doi.org/10.48550/arxiv.2611.08134",
+       "title": "Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure",
        "year": 2026
       },
       {
@@ -2731,43 +2747,38 @@
        "year": 2026
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.17906731",
-       "title": "SENTINEL™ — Deterministic Temporal Cyber-Defense Architecture for Multi-Layer Chronometric Security A High-Integrity Protective Engine for Time-Domain Computing, Coherence Preservation, and Autonomous Intrusion Isolation",
+       "link": "https://doi.org/10.48550/arxiv.2602.13757",
+       "title": "Assessing the Case for Africa-Centric AI Safety Evaluations",
+       "year": 2026
+      },
+      {
+       "link": "https://doi.org/10.1109/mitp.2025.3633473",
+       "title": "Large Language Models in Human Subject Research, and the Presence of Idiosyncratic Human Behaviors",
        "year": 2025
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.17905855",
-       "title": "GRM ™ - Invicta™ – MEMORY BOX - Confinement of Time A Deterministic Temporal Storage Technology Beyond Bit-Based Systems",
+       "link": "https://doi.org/10.48550/arxiv.2508.13179",
+       "title": "Toward an African Agenda for AI Safety",
        "year": 2025
       },
       {
-       "link": "https://doi.org/10.5281/zenodo.17906730",
-       "title": "SENTINEL™ — Deterministic Temporal Cyber-Defense Architecture for Multi-Layer Chronometric Security A High-Integrity Protective Engine for Time-Domain Computing, Coherence Preservation, and Autonomous Intrusion Isolation",
-       "year": 2025
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.17906275",
-       "title": "GRM™ – Memory Box™ Temporal Validation, Stability & Simulation Report High-Fidelity Verification of Temporal Confinement, Drift Response, Epoch Integrity, Replay Determinism, and Cross-Layer Stability",
-       "year": 2025
-      },
-      {
-       "link": "https://doi.org/10.5281/zenodo.17906276",
-       "title": "GRM™ – Memory Box™ Temporal Validation, Stability & Simulation Report High-Fidelity Verification of Temporal Confinement, Drift Response, Epoch Integrity, Replay Determinism, and Cross-Layer Stability",
-       "year": 2025
+       "link": "https://doi.org/10.1162/99608f92.4a42495c",
+       "title": "‘Frontier AI,’ Power, and the Public Interest: Who Benefits, Who Decides?",
+       "year": 2024
       }
      ],
-     "t2_works": 19,
+     "t2_works": 8,
      "t3_capped": false,
      "t3_orgs": 1,
      "t3_university_groups": 1,
      "tier": "Emerging"
     },
     "mainstream": {
-     "g20_median_share": 0.02033,
+     "g20_median_share": 0.02211,
      "insufficient_data": false,
-     "t1_ai_share": 0.00963,
-     "t1_ai_works": 2259,
-     "t1_total_works": 234624,
+     "t1_ai_share": 0.01081,
+     "t1_ai_works": 2445,
+     "t1_total_works": 226101,
      "tier": "Nascent"
     }
    }
@@ -2775,7 +2786,7 @@
  },
  "provisional_thresholds": true,
  "schema_version": 2,
- "snapshot": "2026-07",
+ "snapshot": "2026-12",
  "tier_order": [
   "Nascent",
   "Emerging",
