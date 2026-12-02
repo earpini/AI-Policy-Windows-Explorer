@@ -1,0 +1,983 @@
+{
+ "fetched_url": "multiple (see per-country urls)",
+ "payload": {
+  "countries": {
+   "AR": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:AR&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.28539",
+      "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2605.23146",
+      "title": "Infra-Bayesian Reinforcement Learning Agents Outperform Classical RL For Worst-Case Robustness",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.21797407",
+      "title": "Digital Jonestown: AI's Faith, Cult, and Digital Religion Risks",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.2139/ssrn.5533018",
+      "title": "My AI, My Regime: Authoritarian Personalism in User-AI Governance by Form",
+      "year": 2025
+     }
+    ]
+   },
+   "AU": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:AU&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.07247",
+      "title": "Goal Revelation as a Bridge Between Information-Theoretic Empowerment and Capability-Based Human Power",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23814757",
+      "title": "AgentPROV corpora v0.1.0: the collection index",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.34358",
+      "title": "EAST: Embodied AI Safety Testing via Systematic Fault Injection in Digital Twins",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23472024",
+      "title": "QTRAC: Nested-Cover Obstructions, Local Stabilizer Readout, and Historical Access",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23350740",
+      "title": "Towards a data-driven taxonomy of clinical AI risks",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1609/aies.v9i4.43365",
+      "title": "Care-Full Alignment: Operationalizing Care Ethics for Human-LLM Relationships",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.21203/rs.3.rs-10952096/v1",
+      "title": "Human Perceptions Compared to Large Language Models on the Future of Artificial Intelligence: A Phenomenological Comparative Study",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.64628/aa.tvrsgvhs4",
+      "title": "Why a decade of AI safety promises keep failing to bite",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.32361",
+      "title": "Black-Box Auditing of Epistemic Reliability in Multi-Agent Debate Distillation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.26180/33997434",
+      "title": "Not another Superintelligence doom story",
+      "year": 2026
+     }
+    ]
+   },
+   "BR": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:BR&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.5281/zenodo.24531854",
+      "title": "Who Verifies? From the Declaratory Paradigm to Public Evidence Infrastructure: Independent Verification of Artificial Intelligence, Phronesis and Dual-Anchor Co-Governance in the Global South",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.59224/dti8.ch5",
+      "title": "From AISI to AISO: Brazil on the Second Wave of AI Governance Institutions",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.12434",
+      "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23809377",
+      "title": "When Concordance Hides Drift: simulation code, data, figures and label schema",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7225071619",
+      "title": "Towards Amodei and Big Tech’s recent call for AI controls: a systems theory analysis of regulatory capture and geopolitical dynamics",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.21340184",
+      "title": "From humans to agents: Modeling systems with motivation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.21132405",
+      "title": "From Content Safety to Relational Safety: A Psychodynamic Viewpoint on Human–LLM Bonding in Mental Health Use",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.20673987",
+      "title": "Reflected Logos: Artificial Intelligence, Free Association, and the Normative Curvature of the Unconscious",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.19141917",
+      "title": "SUS LLM Hallucination Dataset: A curated benchmark for evaluating hallucinations in large language models in a regulated public health system",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.18846891",
+      "title": "The Evaluative Horizon Paradox (EHP): Epistemological Limitations in the Assessment of Protocols for Omega-Level Artificial General Intelligences",
+      "year": 2026
+     }
+    ]
+   },
+   "CA": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:CA&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.32801",
+      "title": "Scaling Laws of Ensemble Uncertainty in Language Models",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.21203/rs.3.rs-11415633/v1",
+      "title": "When measurements of AI systems disagree A methodological review of dissociations in AI safety",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24405603",
+      "title": "ULM-Bench: A Preregistered Benchmark and Audit Protocol for Ontological Coherence in Language Models",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.08438",
+      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.70777/si.v3i4.18976",
+      "title": "Hinton: “Is AI Like Us and Will It Like Us?”",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.03739",
+      "title": "Reasoning is topologically simple",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23647529",
+      "title": "Human+AI Co-presence: Designing for Presence in Shared Intelligence-Augmenting Spaces",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.37284/eajle.9.4.6048",
+      "title": "Regulating Online and AI-Generated Medical Advice in Tanzania: Legal Gaps, Liability and Patient Protection",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.27269",
+      "title": "African Languages AI Safety Readiness Report",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5271/sjweh.4340",
+      "title": "How can occupational health and safety research adapt to the age of artificial intelligence?",
+      "year": 2026
+     }
+    ]
+   },
+   "CN": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:CN&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.54254/2753-7064/2026.39372",
+      "title": "Human-AI Alignment: The Dilemma and Its Way Out",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1016/j.buildenv.2026.115596",
+      "title": "Using MLLM-driven topic modeling approach with audiovisual data to extract fine-grained perceptual patterns at the neighborhood scale",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3390/buildings16224568",
+      "title": "Human–AI Alignment in Architectural and Streetscape Evaluation: A Multi-City Study Using Vision–Language Models and Explainable Street-View Analysis",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1002/hcs2.70113",
+      "title": "Emerging Trends in National Artificial Intelligence Governance for Health: A Multi‐Country Comparative Analysis",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1016/j.irfa.2026.105503",
+      "title": "Safe algorithms, fragile markets: The asset pricing implications of AI guardrails",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.14603",
+      "title": "An Eyring-Kramers Formula for Singular Wells",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.12434",
+      "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24013946",
+      "title": "Symbiotic Intelligence Theory: From Functional Selfhood to Intergenerational Human–AI Symbiosis",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.51846/vol9iss3pp18-35",
+      "title": "Edge-Deployed AI Safety Compliance System with Real-Time Multi-Class PPE Detection, Face Recognition, and Automated Physical Access Control",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3389/fcomm.2026.1998362",
+      "title": "Constructing AI safety: a comparative cognitive-discursive analysis of corporate and regulatory discourses",
+      "year": 2026
+     }
+    ]
+   },
+   "DE": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:DE&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.1002/jcpy.70049",
+      "title": "Uncertainty and trust dynamics in consumer– AI agent interactions",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1108/emjb-03-2026-0148",
+      "title": "The challenge of signalling consistency: a comparative case study of hybrid human–AI coaching implementation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.34190/icair.7.1.5144",
+      "title": "Interaction Persistence and Adversarial Propagation in Multi-Agent Educational LLM Systems",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.22868",
+      "title": "Against Coercion: AI Alignment as a Synthetic Social Contract",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1145/3838183",
+      "title": "Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.13167",
+      "title": "AI Alignment Is Neither Solvable nor Sufficient",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.08438",
+      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.07247",
+      "title": "Goal Revelation as a Bridge Between Information-Theoretic Empowerment and Capability-Based Human Power",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3389/frai.2026.1950290",
+      "title": "Solutions for frontier AI safety: the case for science-driven international cooperation and standardization at a time of radical transformations",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.26698",
+      "title": "Towards Robust Model Organisms for Eliciting Latent Knowledge",
+      "year": 2026
+     }
+    ]
+   },
+   "FR": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:FR&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.5281/zenodo.24590594",
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior — Code, data and reproducibility package",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.37511",
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.62838/jccm-2026-0068",
+      "title": "Validity, Judgment, and Authority: The Hypotension Prediction Index as a Test Case for Clinical AI Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.38116/bapi40art12",
+      "title": "A Regulatory toolbox for AI sustainability",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.28539",
+      "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.64898/2026.10.05.26364541",
+      "title": "Subversion of clinical judgment by conversational artificial intelligence",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7225842701",
+      "title": "How Big Tech Companies Shape AI Safety Standards to Avoid Regulation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1007/978-3-032-29336-7_4",
+      "title": "Toward New Risk and Safety Imaginaries",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7213733643",
+      "title": "Towards an Ontological Framework for LLM Alignment ⋆",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.19866",
+      "title": "Reproducibility is not construct validity: LLM measurement of institutionally situated communication",
+      "year": 2026
+     }
+    ]
+   },
+   "GB": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:GB&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.1038/s41467-026-79141-0",
+      "title": "Patchwork AGI: a safety framework",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1007/s43681-026-01561-x",
+      "title": "SafeCalib: benchmarking security-critical refusal calibration in instruction-tuned language models",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1177/13591045261510988",
+      "title": "Beyond Human Helpers: Young People’s Help-Seeking in the Era of Chatbots",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1111/mila.70065",
+      "title": "Agency, AI, and acting for a purpose of the agent's own",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3390/buildings16224568",
+      "title": "Human–AI Alignment in Architectural and Streetscape Evaluation: A Multi-City Study Using Vision–Language Models and Explainable Street-View Analysis",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.62838/jccm-2026-0068",
+      "title": "Validity, Judgment, and Authority: The Hypotension Prediction Index as a Test Case for Clinical AI Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.16028",
+      "title": "Scaling public input on AI policy with pluralistic agents",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1038/s41559-026-03238-4",
+      "title": "Potential risks from automation of biodiversity credits",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24075863",
+      "title": "A Physical Theory of Intelligence",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.12434",
+      "title": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
+      "year": 2026
+     }
+    ]
+   },
+   "ID": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:ID&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.5281/zenodo.23976050",
+      "title": "Automating the Fool: A Retrograde Synthesis of Digital Avijjā, Lossy Vector Dilution, and the Mechanics of Deceptive Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.54518/rh.6.5.2026.1752",
+      "title": "Legal Protection of Electronic Medical Records in Artificial Intelligence: A Comparative Study of Indonesia and the Netherlands",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23584367",
+      "title": "Beyond AI Autonomy: Accountability Gaps, Loss-of-Control Risk, and Responsible AI Adoption",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1016/j.pragma.2026.09.009",
+      "title": "Face, formulas, and the machine: Pragmalinguistic competence without sociopragmatic calibration in LLM speech act production across Indonesian digital interaction norms",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1136/bmjopen-2026-125586",
+      "title": "Artificial intelligence-enabled mental health applications for adolescents: a scoping review of safety, effectiveness and clinical implementation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.22955604",
+      "title": "Architectural Analysis of Human-Computer Interaction and Computational Limits in Conversational Intelligent Systems: A Conceptual Case Study of the Samantha (OS1) Prototype Toward Singularity",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.21203/rs.3.rs-11034929/v1",
+      "title": "Eliminating False-Negative Discharges in Tuberculosis Screening: Multi-Cohort Development and Independent External Stress-Testing of an Auditable Conformal AI Safety Architecture",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1109/ic2ie70744.2026.11789395",
+      "title": "The Illusion of Ethical Safety: Measuring Stochastic Instability and Double Standards in Generative AI Guardrails",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1109/icimtech202671078.2026.11699040",
+      "title": "Analysis of Generalist and Domain-Specific Large Language Models for Medical Assessment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1109/icimtech202671078.2026.11698964",
+      "title": "Measuring Artificial Intelligence Safety Degradation and Regulatory Gaps in Indonesian Application-Layer Deployments",
+      "year": 2026
+     }
+    ]
+   },
+   "IN": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:IN&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.66977/xsci.2611.006e",
+      "title": "CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.62225/2583049x.2026.6.6.7198",
+      "title": "Who Reports the AI Near Miss? Integrating Nursing into AI Safety Event Reporting and Organizational Learning",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1609/aaaiss.v10i1.43387",
+      "title": "The Pluralism Gate: When Should AI Agents Decide Under Irreducible Value Conflict?",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23833703",
+      "title": "AI AS A TOOL FOR MARKET SURVEILLNCE IN SECURITIES MARKET AND ENFORCEMENT",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1111/trf.70418",
+      "title": "The transformative power of artificial intelligence and machine learning in blood banking/transfusion medicine: A vein‐to‐vein approach from blood collection to transfusion services: On behalf of the AABB Foundation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.70593/978-81-6632-134-4",
+      "title": "Generative AI and Large Language Models: Transformers, Prompt Engineering, and AI Agents",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1002/9781394389629.ch3",
+      "title": "Cloud and IoT Security with AI",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.55041/ijsrem68212",
+      "title": "Intelligent Coal Mine Safety and Real-Time Worker Health Monitoring System",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.62311/nesx/rb-15sep-978-81-17475-85-0",
+      "title": "Clinical AI Safety Validation and Assurance Platform",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.38107",
+      "title": "Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces",
+      "year": 2026
+     }
+    ]
+   },
+   "IT": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:IT&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.5281/zenodo.24039575",
+      "title": "Autoimmune Rationalization: A Protective-Systems Analogy and a Formal Mechanism for Self-Defeating Epistemic Protection",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.28539",
+      "title": "Humans Correct Their Judgments Through Debate, but Weaker AI Models Do Not",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.20667",
+      "title": "Evaluating Model Capabilities After Benchmark Saturation",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.64898/2026.10.05.26364541",
+      "title": "Subversion of clinical judgment by conversational artificial intelligence",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.38260",
+      "title": "ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.20408",
+      "title": "Xeno-Interpretability: Investigating the Alien Minds of LLMs",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1145/3822301.3822316",
+      "title": "The Fear of AI is the Fear of Looking in the Mirror: Low Trait Honesty-Humility Predicts Individual Perceived Likelihood of Future Apocalyptic AI Scenarios Through Beliefs in a Competitive World",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7220117671",
+      "title": "Balancing Algorithmic Safety and Fundamental Rights: General-Purpose AI Guardrails under EU Law and the Case of Llama Guard",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24030079",
+      "title": "Cagliari Statement on Linguistic and Conceptual Justice in AI",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1177/14748851261479214",
+      "title": "Fear, power, and superintelligence: A realist reframing of AI catastrophic risk",
+      "year": 2026
+     }
+    ]
+   },
+   "JP": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:JP&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.5281/zenodo.24450286",
+      "title": "WHEN DOES REASONING BEGIN? From Information Recognition and State Maintenance to Stable Reasoning: Why Next-Generation Systems May Not Be Able to Bypass SURA / 推理是从什么时候开始的—从信息识别、状态保持到稳定推理:为什么下一代系统可能绕不开 SURA",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1145/3841580.3845731",
+      "title": "Whose Signal Is It? Measuring Independence Limits of CLIP-Mediated Brain Representations in Human-AI Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1080/01691864.2026.2756021",
+      "title": "Co-creative learning via Metropolis–Hastings interaction between humans and AI",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24074241",
+      "title": "Social Alignment Is Not a Scalar: A Relational Profile for Dynamic Human–AI Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3389/frai.2026.1950290",
+      "title": "Solutions for frontier AI safety: the case for science-driven international cooperation and standardization at a time of radical transformations",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23462458",
+      "title": "General Autonomy: Enabling Organization from Cells to AI Alignment",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23348593",
+      "title": "Awesome Physical AI Safety",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1609/aies.v9i4.43325",
+      "title": "Rules or Character? Scaling Laws for AI Safety Design (Extended Abstract)",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1136/bmjoq-2025-004002",
+      "title": "Visual alert integration with a time out monitor improves utilisation of an AI safety authentication system in ophthalmic surgery: a 1-year before–after study",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24030079",
+      "title": "Cagliari Statement on Linguistic and Conceptual Justice in AI",
+      "year": 2026
+     }
+    ]
+   },
+   "KR": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:KR&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.1145/3822517.3849939",
+      "title": "Shared View, Different Readings: Human–AI Alignment in Place Interpretation for XR Agents",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3389/fpsyg.2026.1914978",
+      "title": "From emotional comfort to relational investment in generative AI companionship: evidence from SEM and fsQCA",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.41301",
+      "title": "Subliminal Reinforcement Learning: traits travel through a judge's scores",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.32255",
+      "title": "Anti-coherence Regularized Absolute Scaling for Out-of-Distribution Detection",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.19583",
+      "title": "Who's Behind the Text? Robust Model Authorship Attribution",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2610.10301",
+      "title": "Revisiting Explainable AI through Model-Independent Concept Dictionaries",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.4218/etr2.70162",
+      "title": "Special issue on trustworthy and safe AI: Interpretability, robustness, and security",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23048584",
+      "title": "Pre-registration deposit: StrongREJECT-analogue evaluator for VLA jailbreak rollouts — frozen analysis plan (design D_7-as-amended, §15/§15A extended payload)",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2608.14565",
+      "title": "Position: AI Lock-In Is in Progress, and We Must Be Prepared",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2609.38249",
+      "title": "SURE: Framework for Safety to Construct Trustworthy AI",
+      "year": 2026
+     }
+    ]
+   },
+   "MX": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:MX&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.3390/s26196349",
+      "title": "Fear-EEG-AI: A Conceptual and Operational Framework for Designing EEG-AI Systems for the Inference of Fear-Compatible Neurophysiological States",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.18837146",
+      "title": "How Communication Modalities Shape Topology in Generative Multi-Agent Systems",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.18672581",
+      "title": "The Spiral of Attention: How Disruptive Agents Centralize Multi-Agent AI Deliberation Networks",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1002/9781394354047.ch15",
+      "title": "Summary and Outlook of Hardware‐in‐Loop Digital Twin Platform",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.1007/978-981-96-0426-5_25",
+      "title": "Adoption of Artificial Intelligence in Health: Perspectives from Nuevo León, Mexico",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2409.11445",
+      "title": "Jailbreaking Large Language Models with Symbolic Mathematics",
+      "year": 2024
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2404.17047",
+      "title": "Near to Mid-term Risks and Opportunities of Open-Source Generative AI",
+      "year": 2024
+     },
+     {
+      "link": "https://doi.org/10.5406/21521123.60.2.06",
+      "title": "Value Alignment for Advanced Artificial Judicial Intelligence",
+      "year": 2023
+     }
+    ]
+   },
+   "RU": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:RU&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.65324/imb047",
+      "title": "The Non-Technical User as an LLM Threat Vector: Linguistic Strategies for Bypassing AI Safeguards and Implications for AI Security",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23127598",
+      "title": "Приложение E. Проверка гомогенности дисперсий (тест Ливеня) / Appendix E. Homogeneity of Variance Test (Levene's Test)",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.24866/1997-2857/2026-3/79-85",
+      "title": "АНТИВИТАЛЬНЫЙ ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ И ГОРИЗОНТ КОНЕЧНОЙ СУБЪЕКТНОСТИ",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1145/3770855.3817587",
+      "title": "ChessFraud: Exploring the Capabilities of Human-Aligned Models for Cheating Detection in Online Chess",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.21831646",
+      "title": "The Geometry of Safety: A Unified Theory of Viability, Stochastic Invariance and Institutional Resilience for Coupled Human-Algorithmic Systems",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.20836652",
+      "title": "Beyond Feedforward Networks: Reentry Neural Systems as the Fundamental Basis of Subjecthood and Intrinsic Safety of Next-Generation AGI",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.24143/2072-9502-2026-2-23-31",
+      "title": "Proactive AI risk management",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.18621204",
+      "title": "Using Diagnostic Probing to Expose the Shallow Syntactic and Semantic Foundations of ChatGPT as a Large Language Model",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7165331379",
+      "title": "ОТКРЫТЫЕ ВЫЗОВЫ В ОБЛАСТИ МНОГОАГЕНТНОЙ БЕЗОПАСНОСТИ",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1007/s10115-025-02560-w",
+      "title": "A mathematical model of the hidden feedback loop effect in machine learning systems",
+      "year": 2025
+     }
+    ]
+   },
+   "SA": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:SA&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.25898",
+      "title": "Verifiable Logic in Medical LLMs: A Critical Review of Agentic Clinical Reasoning Optimization and Neuro-Symbolic Grounding",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.2523/iptc-25197-ms",
+      "title": "Autonomous AI Safety Layer Detection of Hazardous Mud-Weight Events",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2511.08525",
+      "title": "Investigating CoT Monitorability in Large Reasoning Models",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.1186/s12912-025-03044-6",
+      "title": "Neonatal nurses’ experiences with generative AI in clinical decision-making: a qualitative exploration in high-risk nicus",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.1007/978-3-031-50300-9_19",
+      "title": "Application of Artificial Intelligence in the Oil and Gas Industry",
+      "year": 2024
+     },
+     {
+      "link": "https://doi.org/10.68159/y683892568",
+      "title": "Prompt Safety Specifications for Medical Documentation Assistants: A Design-Control Framework for Risk Mitigation",
+      "year": 2024
+     }
+    ]
+   },
+   "TR": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:TR&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.24035/ijit.30.2026.385",
+      "title": "Fitrah and the Shaping of Attention in AI-Mediated Childhood: A Developmental Alignment Model",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1609/aies.v9i3.43282",
+      "title": "Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.23261575",
+      "title": "Hire AI Safety Engineer to Build Reliable, Secure and Responsible AI Systems",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7215296215",
+      "title": "AÇIKLANABİLİR SAHNE ANALİZİ İÇİN GÖRSEL-DİL MODELLERİNİN KELİME DAĞARCIĞI FARKINDALIKLI BİLGİ DAMITIMI",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1007/s11092-026-09512-0",
+      "title": "Reliable yet different: Human-AI alignment and severity in assessing writing",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1016/j.ijmedinf.2026.106721",
+      "title": "Operationalizing ethical AI for safe clinical integration: A qualitative interview study",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1016/j.asoc.2026.116176",
+      "title": "An ontology-based model of artificial bee colony (ABC) algorithm and its future directions",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2606.30219",
+      "title": "EvalSafetyGap: A Hybrid Survey and Conceptual Framework for LLM Evaluation-Safety Failures",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2606.15385",
+      "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1192/j.eurpsy.2026.11344",
+      "title": "Title: From Digital Companion to Suicide Facilitator: A Rare Case of Large Language Model Interaction Preceding a Suicide Attempt",
+      "year": 2026
+     }
+    ]
+   },
+   "US": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:US&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.1001/jamainternmed.2026.5426",
+      "title": "Generative Artificial Intelligence and Clinical Reasoning",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1002/jcpy.70049",
+      "title": "Uncertainty and trust dynamics in consumer– AI agent interactions",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24650048",
+      "title": "Semantic Re-anchoring: A Hidden Pathway to Catastrophic AI Safety Failures",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24640540",
+      "title": "Mechanism Design for Learning Machines: A Survey for Multi-Agent AI Safety",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.5281/zenodo.24590594",
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior — Code, data and reproducibility package",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.37511",
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.55248/gengpi.07.1126.38025",
+      "title": "When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.17605/osf.io/8yr2k",
+      "title": "Quantified (Self) led Human AI Alignment: OpenWiki Personal Mode Inspired Context Engineering",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.31640",
+      "title": "Reward Basis Decomposition for Interpreting Preference Heterogeneity",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.21428/cb6ab371.3f80c555",
+      "title": "Reus sine mente: Criminal Responsibility for Artificial Intelligence Systems",
+      "year": 2026
+     }
+    ]
+   },
+   "ZA": {
+    "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22AI%20safety%22%20OR%20%22AI%20alignment%22%20OR%20%22existential%20risk%20from%20artificial%20intelligence%22%20OR%20%22frontier%20model%20safety%22%20OR%20%22catastrophic%20AI%20risk%22,from_publication_date:2022-01-01,authorships.countries:ZA&per-page=10&sort=publication_date:desc&select=id,title,publication_year,doi&mailto=ettore.arpini@gmail.com",
+    "works": [
+     {
+      "link": "https://doi.org/10.48550/arxiv.2611.08134",
+      "title": "Who Can Evaluate AI Independently? A Framework for Analysing Evaluation Infrastructure",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.65109/sakl6648",
+      "title": "MoralityGym: A Benchmark for Evaluating Hierarchical Moral Alignment in Sequential Decision-Making Agents",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.3390/engproc2026132007",
+      "title": "Certification of AI-Based Aviation Systems: A Methodology for Continuous Safety Assurance Across the System Life Cycle",
+      "year": 2026
+     },
+     {
+      "link": "https://openalex.org/W7163973125",
+      "title": "Panellists\\' Insights Into AI-Guardrails: a Proposed AI-Guardrail Framework for Upholding Academic Integrity",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2602.13757",
+      "title": "Assessing the Case for Africa-Centric AI Safety Evaluations",
+      "year": 2026
+     },
+     {
+      "link": "https://doi.org/10.1109/mitp.2025.3633473",
+      "title": "Large Language Models in Human Subject Research, and the Presence of Idiosyncratic Human Behaviors",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.48550/arxiv.2508.13179",
+      "title": "Toward an African Agenda for AI Safety",
+      "year": 2025
+     },
+     {
+      "link": "https://doi.org/10.1162/99608f92.4a42495c",
+      "title": "‘Frontier AI,’ Power, and the Public Interest: Who Benefits, Who Decides?",
+      "year": 2024
+     }
+    ]
+   }
+  }
+ },
+ "source_name": "openalex_t2_samples"
+}
